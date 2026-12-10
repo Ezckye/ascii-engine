@@ -1,0 +1,11 @@
+# Build outputs (build.sh / build.bat regenerate these; launchers build the JAR if missing)
+out/
+dist/
+*.class
+
+# Editor and OS files
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
